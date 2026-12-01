@@ -1,5 +1,9 @@
 # Order Processing E-commerce System
 
+## Demo
+
+[![Watch the project demo on YouTube](https://img.youtube.com/vi/WtZNcCWNAu4/hqdefault.jpg)](https://www.youtube.com/watch?v=WtZNcCWNAu4)
+
 ## What I built
 - Four services for orders, inventory, payments, and notifications.
 - An asynchronous order workflow using Kafka, Debezium, and the transactional outbox pattern.
