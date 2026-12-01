@@ -2,7 +2,9 @@
 
 ## Demo
 
-[![Watch the project demo on YouTube](https://img.youtube.com/vi/WtZNcCWNAu4/hqdefault.jpg)](https://www.youtube.com/watch?v=WtZNcCWNAu4)
+[![Watch the project demo on YouTube](https://img.youtube.com/vi/WtZNcCWNAu4/maxresdefault.jpg)](https://www.youtube.com/watch?v=WtZNcCWNAu4)
+
+[▶ Play the demo on YouTube](https://www.youtube.com/watch?v=WtZNcCWNAu4)
 
 ## What I built
 - Four services for orders, inventory, payments, and notifications.
